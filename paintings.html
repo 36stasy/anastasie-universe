@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Картины — Anastasie Universe</title>
+<meta name="description" content="Энергетические картины Anastasie: работы в наличии, авторские заказы и приватная коллекция.">
+<meta name="keywords" content="энергетические картины купить, картина на заказ, авторская картина, картины меняющие жизнь, картина для дома, картина под запрос">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://anastasieuniverse.online/paintings.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anastasie Universe">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Картины — Anastasie Universe">
+<meta property="og:description" content="Энергетические картины Anastasie: работы в наличии, авторские заказы и приватная коллекция.">
+<meta property="og:url" content="https://anastasieuniverse.online/paintings.html">
+<meta property="og:image" content="https://anastasieuniverse.online/images/sold/izobilie-dushi.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Картины — Anastasie Universe">
+<meta name="twitter:description" content="Энергетические картины Anastasie: работы в наличии, авторские заказы и приватная коллекция.">
+<meta name="twitter:image" content="https://anastasieuniverse.online/images/sold/izobilie-dushi.jpg">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Курсор -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Звёздный фон -->
+<canvas id="starCanvas"></canvas>
+
+<!-- Мобильный оверлей -->
+<div class="mobile-menu-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="index.html">Anastasie</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" onclick="closeMobileMenu()">Главная</a></li>
+    <li><a href="about.html" onclick="closeMobileMenu()">Обо мне</a></li>
+    <li><a href="yantras.html" onclick="closeMobileMenu()">Янтры</a></li>
+    <li><a href="paintings.html" class="active" onclick="closeMobileMenu()">Картины</a></li>
+    <li><a href="paintings.html#stories" onclick="closeMobileMenu()">Истории картин</a></li>
+    <li><a href="yantras.html#quiz" onclick="closeMobileMenu()">Персональный подбор</a></li>
+    <li><a href="shop.html" onclick="closeMobileMenu()">Магазин</a></li>
+    <li class="nav-mobile-cta"><a href="contact.html" onclick="closeMobileMenu()">Написать</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Написать</a>
+  <button class="hamburger" id="hamburgerBtn" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<section id="how-paintings-work">
+  <div class="glow-line" style="top:0;"></div>
+  <div class="hpw-inner">
+    <div style="text-align:center;">
+      <p class="section-label reveal">Процесс</p>
+      <h2 class="section-title reveal reveal-delay-1">Как рождаются <em>картины</em></h2>
+    </div>
+    <div class="hpw-grid">
+      <div class="hpw-story reveal">
+        <span class="hpw-story-label">До первого мазка</span>
+        <p class="hpw-story-text">Каждая картина начинается не с замысла, а с видения - оно приходит само: во сне, в медитации, вспышкой ясности. Я не решаю заранее, что будет на холсте - вхожу в состояние потока и переношу то, что приходит, слой за слоем.</p>
+        <p class="hpw-story-text">Перед тем как начать, я подбираю благоприятный день для работы по древнейшей ведической системе - джйотиш. Этой практикой занимаюсь уже около 8 лет. Пока пишу картину, читаю нужные ей мантры, формирую намерение и заряжаю её тем, что она должна нести.</p>
+        <p class="hpw-story-text">Пишу маслом и акрилом, иногда добавляю золотую поталь - но материал вторичен по сравнению с тем, что происходит внутри процесса.</p>
+        <p class="hpw-story-text">При создании происходит большая энергетическая работа - и по её итогу картина становится настоящим артефактом. <em>Я не создаю продукт - я передаю то, что вижу.</em> Поэтому у каждой картины есть своя задача, и она начинает работать в тот момент, когда попадает в ваше пространство.</p>
+      </div>
+      <div>
+        <div class="hpw-point reveal">
+          <div class="hpw-point-icon">✦</div>
+          <div class="hpw-point-body">
+            <div class="hpw-point-title">Живопись в состоянии потока</div>
+            <div class="hpw-point-text">Я не работаю по референсу и не планирую композицию заранее - картина проявляется через меня в состоянии медитативной связи.</div>
+          </div>
+        </div>
+        <div class="hpw-point reveal reveal-delay-1">
+          <div class="hpw-point-icon">✦</div>
+          <div class="hpw-point-body">
+            <div class="hpw-point-title">У каждой картины своя задача</div>
+            <div class="hpw-point-text">Любовь, изобилие, защита, покой - энергия картины определяется не декором, а тем, что было вложено при её создании.</div>
+          </div>
+        </div>
+        <div class="hpw-point reveal reveal-delay-2">
+          <div class="hpw-point-icon">✦</div>
+          <div class="hpw-point-body">
+            <div class="hpw-point-title">Единственный экземпляр</div>
+            <div class="hpw-point-text">Я не пишу повторов. Когда картина находит своего человека, этот сюжет и эта энергия больше не повторяются.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:56px;max-width:420px;margin-left:auto;margin-right:auto;">
+      <p style="font-size:10px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:12px;text-align:center;">Смотрите, как рождаются картины</p>
+      <div class="wiy-video-grid">
+        <div class="wiy-video-tile" onclick="openLightbox('paintingMake',0)"><video muted loop playsinline preload="metadata"><source src="images/process-video.mp4" type="video/mp4"></video></div>
+        <div class="wiy-video-tile" onclick="openLightbox('paintingMake',1)"><img src="images/process-inprogress.jpg" alt="Картина в процессе создания" loading="lazy"></div>
+        <div class="wiy-video-tile" onclick="openLightbox('paintingMake',2)"><img src="images/process-materials.jpg" alt="Материалы: масло, акрил, золотая поталь" loading="lazy"></div>
+        <div class="wiy-video-tile" onclick="openLightbox('paintingMake',3)">
+          <video muted loop playsinline preload="metadata"><source src="images/paint-videos/paint-1.mp4" type="video/mp4"></video>
+          <span class="wiy-video-more">+12</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="paintings">
+  <div class="glow-line" style="top:0;"></div>
+  <div class="paintings-inner">
+    <div class="paintings-head">
+      <p class="section-label reveal">Живая энергия на холсте</p>
+      <h2 class="section-title reveal reveal-delay-1">Картины <em>в наличии</em></h2>
+      <p class="reveal reveal-delay-2" style="color:var(--text-dim);margin-top:16px;font-size:15px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.8;">
+        Каждая написана в состоянии потока. Несёт в себе определённую энергию - вы почувствуете свою.
+      </p>
+    </div>
+
+    <div class="paintings-grid">
+
+      <div class="painting-card reveal" onclick="openModal('put')">
+        <div class="painting-card-img-wrap">
+          <div class="painting-badge">1 экземпляр</div>
+          <img src="images/put.jpg" alt="Путь к себе" class="painting-card-img">
+        </div>
+        <div class="painting-card-body">
+          <div class="painting-title">«Путь к себе»</div>
+          <div class="painting-energy">Духовный путь · Раскрытие · Сила духа</div>
+          <div class="painting-price">63 000 ₽</div>
+          <span class="painting-btn">Подробнее</span>
+        </div>
+      </div>
+
+      <div class="painting-card reveal reveal-delay-1" onclick="openModal('obitel')">
+        <div class="painting-card-img-wrap">
+          <div class="painting-badge">1 экземпляр</div>
+          <img src="images/obitel.jpg" alt="Обитель Шивы" class="painting-card-img">
+        </div>
+        <div class="painting-card-body">
+          <div class="painting-title">«Обитель Шивы»</div>
+          <div class="painting-energy">Трансформация · Защита · Высшее Я</div>
+          <div class="painting-price">58 000 ₽</div>
+          <span class="painting-btn">Подробнее</span>
+        </div>
+      </div>
+
+      <div class="painting-card reveal reveal-delay-2" onclick="openModal('slianie')">
+        <div class="painting-card-img-wrap">
+          <div class="painting-badge">1 экземпляр</div>
+          <img src="images/slianie.jpg" alt="Слияние миров" class="painting-card-img">
+        </div>
+        <div class="painting-card-body">
+          <div class="painting-title">«Слияние миров»</div>
+          <div class="painting-energy">Любовь · Отношения · Партнёрство</div>
+          <div class="painting-price">57 000 ₽</div>
+          <span class="painting-btn">Подробнее</span>
+        </div>
+      </div>
+
+      <div class="painting-card reveal" onclick="openModal('vodopad')">
+        <div class="painting-card-img-wrap">
+          <div class="painting-badge">1 экземпляр</div>
+          <img src="images/vodopad.jpg" alt="Водопад Флорес" class="painting-card-img">
+        </div>
+        <div class="painting-card-body">
+          <div class="painting-title">«Водопад Флорес»</div>
+          <div class="painting-energy">Покой · Свобода · Поток</div>
+          <div class="painting-price">36 000 ₽</div>
+          <span class="painting-btn">Подробнее</span>
+        </div>
+      </div>
+
+      <div class="painting-card reveal reveal-delay-2" onclick="openModal('sverxsoznanie')">
+        <div class="painting-card-img-wrap">
+          <div class="painting-badge">1 экземпляр</div>
+          <img src="images/sverxsoznanie.jpg" alt="Сверхсознание" class="painting-card-img">
+        </div>
+        <div class="painting-card-body">
+          <div class="painting-title">«Сверхсознание»</div>
+          <div class="painting-energy">Структура сверхчеловека · Связь с Богом</div>
+          <div class="painting-price">66 000 ₽</div>
+          <span class="painting-btn">Подробнее</span>
+        </div>
+      </div>
+
+    </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:24px;padding:28px 32px;background:rgba(255,255,255,0.6);border:1px solid rgba(196,71,43,0.18);border-radius:16px;backdrop-filter:blur(6px);" class="reveal">
+      <p style="color:var(--text-dim);font-size:15px;line-height:1.8;">Все картины написаны маслом и акрилом на холсте. Каждая - единственная в своём роде, продаётся только как оригинал.</p>
+    </div>
+
+    <!-- CUSTOM COMMISSION -->
+    <div class="custom-commission-block reveal" style="margin-top:56px;">
+      <div class="custom-commission-inner">
+        <div class="custom-commission-left">
+          <p class="section-label" style="color:#E2895F;margin-bottom:16px;">Авторская работа</p>
+          <h3 class="custom-commission-title">Картина, написанная<br>для вас лично</h3>
+          <p class="custom-commission-text">Иногда нужная картина ещё не существует - она ждёт, пока для неё не придёт правильный запрос. Если ни одна из готовых работ не отозвалась точно так, как вам нужно, - напишите мне. Я войду в состояние связи с вашим пространством, получу видение о том, что именно оно призывает, выберу благоприятный день по Ведической системе и напишу работу, которая будет создана конкретно под ваш запрос, вашу ситуацию и вашу жизнь.</p>
+          <p class="custom-commission-text" style="opacity:0.6;font-size:13px;">Это не «картина на заказ» в обычном понимании. Это видение, полученное для вас с Высших планов и перенесённое на холст в состоянии медитации.</p>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:24px;">
+            <a href="contact.html" class="custom-commission-btn">Написать об авторской работе</a>
+          </div>
+          <p style="font-size:11px;color:rgba(255,245,224,0.35);margin-top:14px;letter-spacing:0.05em;">Стоимость и сроки обсуждаются индивидуально · От 50 000 ₽ · Ограниченные места</p>
+        </div>
+        <div class="custom-commission-right">
+          <div class="custom-commission-steps">
+            <div class="cc-step">
+              <span class="cc-step-num">01</span>
+              <span class="cc-step-text">Вы рассказываете о своём запросе и пространстве</span>
+            </div>
+            <div class="cc-step">
+              <span class="cc-step-num">02</span>
+              <span class="cc-step-text">Я вхожу в состояние и получаю знание и образ</span>
+            </div>
+            <div class="cc-step">
+              <span class="cc-step-num">03</span>
+              <span class="cc-step-text">Выбираю благоприятный планетарный день и начинаю работу над созданием</span>
+            </div>
+            <div class="cc-step">
+              <span class="cc-step-num">04</span>
+              <span class="cc-step-text">Картина приходит к вам - единственная в своём роде</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- РЕАЛЬНЫЕ ИСТОРИИ / МОМЕНТЫ ПЕРЕДАЧИ РАБОТ -->
+    <div id="stories" style="margin-top:100px;scroll-margin-top:100px;">
+      <div style="text-align:center;margin-bottom:40px;">
+        <p class="section-label reveal">Реальные истории</p>
+        <h2 class="section-title reveal reveal-delay-1">Когда картины <em>меняют жизни</em></h2>
+      </div>
+      <p class="reveal" style="text-align:center;font-size:12px;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Моменты передачи работ</p>
+      <div class="gallery-strip reveal" id="gs-clients" style="margin-bottom:24px;justify-content:center;flex-wrap:wrap;">
+        <div class="gallery-item" onclick="openLightbox('clients',0)"><video muted loop playsinline preload="metadata"><source src="images/case-elena.mp4" type="video/mp4"></video></div>
+        <div class="gallery-item" onclick="openLightbox('clients',1)"><img src="images/case-elena.jpg" alt="Anastasie и клиентка Елена" loading="lazy"></div>
+        <div class="gallery-item" onclick="openLightbox('clients',2)"><video muted loop playsinline preload="metadata"><source src="images/case-zlata.mp4" type="video/mp4"></video></div>
+        <div class="gallery-item" onclick="openLightbox('clients',3)"><video muted loop playsinline preload="metadata"><source src="images/case-anastasia.mp4" type="video/mp4"></video></div>
+      </div>
+    </div>
+
+    <!-- SOLD PAINTINGS - добавляй проданные картины сюда -->
+    <div style="margin-top:80px;">
+      <p class="section-label" style="text-align:center;margin-bottom:12px;">Архив работ</p>
+      <h3 style="font-family:'Anticva',serif;font-size:32px;font-weight:300;text-align:center;margin-bottom:8px;color:var(--text);">Проданные картины</h3>
+      <p style="text-align:center;color:var(--text-dim);font-size:13px;margin-bottom:40px;line-height:1.7;">Эти работы уже нашли своих хозяев и продолжают жить в новых пространствах.</p>
+      <div class="paintings-grid" id="soldGrid">
+
+        <div class="painting-card reveal" onclick="openModal('izobilie-dushi')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/izobilie-dushi.jpg" alt="«Изобилие Души»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Изобилие Души»</div>
+            <div class="painting-energy">Изобилие · Процветание · Душа</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-1" onclick="openModal('toucans')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/toucans.jpg" alt="«Эдем»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Эдем»</div>
+            <div class="painting-energy">Любовь · Встреча · Новая жизнь</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-2" onclick="openModal('vdohnovenie')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/vdohnovenie.jpg" alt="«Вдохновение и жизненная сила»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Частная коллекция</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Вдохновение и жизненная сила»</div>
+            <div class="painting-energy">Перемены · Бизнес · Внутренняя сила</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal" onclick="openModal('tara-yantra-original')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/tara-yantra-original.jpg" alt="«Великая тибетская янтра Зелёной Тары»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Частная коллекция</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Великая тибетская янтра Зелёной Тары»</div>
+            <div class="painting-energy">Изобилие · Портал желаний · Артефакт</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-1" onclick="openModal('canyon')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/canyon.jpg" alt="«Изобилие и богатство»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Изобилие и богатство»</div>
+            <div class="painting-energy">Заземление · Стабильность · Богатство</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-2" onclick="openModal('intuicia')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/intuicia.jpg" alt="«Интуиция»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Интуиция»</div>
+            <div class="painting-energy">Интуиция · Вещие сны · Внутренний голос</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal" onclick="openModal('sila-roda')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/sila-roda.jpg" alt="«Сила рода»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Частная коллекция</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Сила рода»</div>
+            <div class="painting-energy">Семья · Род · Поддержка</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-1" onclick="openModal('angel-cloud')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/angel-cloud.jpg" alt="«Защита Архангела Михаила»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Защита Архангела Михаила»</div>
+            <div class="painting-energy">Защита · Семья · Род</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-2" onclick="openModal('wave-mountain')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/wave-mountain.jpg" alt="«Мудрость и могущество»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Мудрость и могущество»</div>
+            <div class="painting-energy">Бизнес · Партнёрство · Гармония дома</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal" onclick="openModal('predvkushenie')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/predvkushenie.jpg" alt="«Предвкушение»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Частная коллекция</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Предвкушение»</div>
+            <div class="painting-energy">Исполнение желаний · Лёгкость · Мантра</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <div class="painting-card reveal reveal-delay-1" onclick="openModal('lions')">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/beyond-together.jpg" alt="«Beyond together»" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Beyond together»</div>
+            <div class="painting-energy">Любовь · Родственная душа · Гармония</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+
+        <!-- Шаблон карточки проданной картины:
+        <div class="painting-card" onclick="...">
+          <div class="painting-card-img-wrap" style="position:relative;">
+            <img src="images/sold/НАЗВАНИЕ.jpg" class="painting-card-img">
+            <div style="position:absolute;top:12px;left:12px;background:rgba(138,25,0,0.75);color:#E2895F;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;padding:4px 12px;border-radius:25px;">Продана</div>
+          </div>
+          <div class="painting-card-body">
+            <div class="painting-title">«Название»</div>
+            <div class="painting-energy">Энергия · Смысл</div>
+            <span class="painting-btn">Смотреть историю</span>
+          </div>
+        </div>
+        -->
+        <div style="grid-column:1/-1;">
+          <div style="padding:56px 40px;border:1px solid rgba(196,71,43,0.15);border-radius:20px;background:linear-gradient(135deg,rgba(251,248,242,0.8),rgba(228,168,140,0.15));backdrop-filter:blur(6px);text-align:center;">
+            <svg viewBox="0 0 80 80" fill="none" style="width:64px;height:64px;margin:0 auto 20px;display:block;opacity:0.4;">
+              <circle cx="40" cy="40" r="36" stroke="#C4472B" stroke-width="0.8"/>
+              <circle cx="40" cy="40" r="24" stroke="#C4472B" stroke-width="0.8"/>
+              <polygon points="40,16 62,56 18,56" stroke="#C4472B" stroke-width="0.7" fill="none" opacity="0.7"/>
+              <polygon points="40,64 18,24 62,24" stroke="#C4472B" stroke-width="0.7" fill="none" opacity="0.7"/>
+              <circle cx="40" cy="40" r="5" fill="#C4472B" opacity="0.5"/>
+            </svg>
+            <p style="font-family:'Anticva',serif;font-size:22px;font-weight:300;color:var(--text);margin-bottom:10px;line-height:1.3;">Каждая картина находит своего человека</p>
+            <p style="font-size:13px;color:var(--text-muted);line-height:1.7;max-width:420px;margin:0 auto 24px;">Проданные работы обретают новый дом - и продолжают работать там. Хотите похожую энергию для себя - расскажите о запросе.</p>
+            <a href="contact.html" class="painting-btn" style="display:inline-block;text-decoration:none;">Написать Анастасии</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="private-collection" style="position:relative;padding:160px 60px;background:#4A1D12 url('images/arch-private-collection.jpg') center 30%/cover no-repeat;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:linear-gradient(160deg,rgba(74,29,18,0.88) 0%,rgba(138,25,0,0.82) 55%,rgba(74,29,18,0.9) 100%);"></div>
+  <div class="glow-line" style="top:0;"></div>
+  <div style="position:relative;z-index:1;max-width:720px;margin:0 auto;text-align:center;">
+    <p class="section-label reveal" style="color:#E2895F;">Не для витрины</p>
+    <h2 class="section-title reveal reveal-delay-1" style="color:#FFF5E0;">Приватная <em style="color:#E2895F;">коллекция</em></h2>
+    <p class="reveal reveal-delay-2" style="color:rgba(255,245,224,0.82);margin-top:22px;font-size:15px;line-height:1.9;">
+      Оригиналы флагманских работ - «Усиленная Сурья», «Великая Шри МахаЛакшми» и несколько авторских полотен, на создание которых уходило от нескольких месяцев до двух лет - я не продаю через витрину и корзину. Не потому что это секрет, а потому что разговор о вещи такого масштаба всегда происходит лично, между двумя людьми, а не через кнопку «купить сейчас». Большая часть таких работ находит своих хозяев именно так - через личную рекомендацию тех, кто уже живёт рядом с моей работой, а не через рекламу.
+    </p>
+    <p class="reveal reveal-delay-2" style="color:rgba(255,245,224,0.82);margin-top:16px;font-size:15px;line-height:1.9;">
+      Если вы дочитали до этого места - это не случайно и чувствуете, что готовы к работе такого уровня - напишите мне сами.
+    </p>
+    <a href="contact.html" class="hero-btn reveal reveal-delay-3" style="opacity:1;animation:none;color:#fff;background:var(--terracotta);border-color:#E2895F;margin-top:24px;display:inline-block;">Написать лично Анастасии</a>
+    <p style="margin-top:22px;font-size:11px;color:rgba(255,245,224,0.55);letter-spacing:0.05em;">Личный ответ в течение 24 часов</p>
+  </div>
+</section>
+
+<div class="lightbox-overlay" id="lightboxOverlay" onclick="if(event.target===this) closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)">‹</button>
+  <div class="lightbox-media" id="lightboxMedia"></div>
+  <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)">›</button>
+</div>
+
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeModalBtn()">✕</button>
+    <img id="modalImg" src="" alt="" class="modal-img" onclick="openPaintingGallery(0)">
+    <div class="modal-gallery-strip" id="modalGalleryStrip"></div>
+    <div class="modal-body">
+      <p class="modal-label" id="modalLabel">Картина в наличии</p>
+      <h3 class="modal-title" id="modalTitle"></h3>
+      <p class="modal-size" id="modalSize"></p>
+      <div class="modal-text" id="modalText"></div>
+      <div class="modal-price" id="modalPrice"></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px;">
+        <a href="contact.html" class="modal-cta" id="modalCtaBtn">Приобрести</a>
+      </div>
+      <p style="font-size:11px;color:var(--text-muted);line-height:1.6;" id="modalCtaNote">Картина существует в единственном экземпляре.</p>
+    </div>
+  </div>
+</div>
+
+<nav class="page-nav" aria-label="Навигация по страницам">
+  <a href="yantras.html" class="page-nav-link page-nav-prev">
+    <span class="page-nav-label">← Предыдущая</span>
+    <span class="page-nav-title">Янтры</span>
+  </a>
+  <a href="shop.html" class="page-nav-link page-nav-next">
+    <span class="page-nav-label">Следующая →</span>
+    <span class="page-nav-title">Магазин</span>
+  </a>
+</nav>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      Anastasie Universe
+      <span>Энергетический художник · @anastasie_universe</span>
+    </div>
+    <div class="footer-links">
+      <a href="about.html">Обо мне</a>
+      <a href="yantras.html">Янтры</a>
+      <a href="shop.html">Магазин</a>
+      <a href="paintings.html#stories">Истории картин</a>
+    </div>
+    <div class="footer-social">
+      <span class="footer-social-label">Соцсети:</span>
+      <a href="https://t.me/lifeasanastasie" target="_blank" class="social-link" title="Telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4"/></svg></a>
+      <a href="https://www.instagram.com/anastasie_universe?igsh=dGU2MTB3bWl2OXdr&utm_source=qr" target="_blank" class="social-link" title="Instagram*" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.2"/><path d="M16.5 7.5l0 .01"/></svg></a>
+      <a href="https://youtube.com/@anastasie_universe?si=VTZ12D5fS79ERxpj" target="_blank" class="social-link" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/></svg></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">
+      <a href="legal.html#privacy">Политика конфиденциальности</a>
+      <a href="legal.html#returns">Политика возврата</a>
+      <a href="legal.html#offer">Публичная оферта</a>
+    </div>
+    <div style="margin-top:12px;">© 2026 Anastasie Universe · Все права защищены · Самозанятый Кормщикова Анастасия Андреевна · ИНН 402577263044</div>
+    <span style="font-size:10px;opacity:0.5;margin-top:6px;display:inline-block;">* Instagram принадлежит Meta - организации, признанной экстремистской и запрещённой на территории РФ</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

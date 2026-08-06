@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Написать мне — Anastasie Universe</title>
+<meta name="description" content="Выберите удобный способ связи с Anastasie: Telegram, ВКонтакте или email.">
+<meta name="keywords" content="написать Anastasie, контакты Anastasie Universe, Anastasie Telegram, Anastasie ВКонтакте">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://anastasieuniverse.online/contact.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anastasie Universe">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Написать мне — Anastasie Universe">
+<meta property="og:description" content="Выберите удобный способ связи с Anastasie: Telegram, ВКонтакте или email.">
+<meta property="og:url" content="https://anastasieuniverse.online/contact.html">
+<meta property="og:image" content="https://anastasieuniverse.online/images/about-9.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Написать мне — Anastasie Universe">
+<meta name="twitter:description" content="Выберите удобный способ связи с Anastasie: Telegram, ВКонтакте или email.">
+<meta name="twitter:image" content="https://anastasieuniverse.online/images/about-9.jpg">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Курсор -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Звёздный фон -->
+<canvas id="starCanvas"></canvas>
+
+<!-- Мобильный оверлей -->
+<div class="mobile-menu-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="index.html">Anastasie</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" onclick="closeMobileMenu()">Главная</a></li>
+    <li><a href="about.html" onclick="closeMobileMenu()">Обо мне</a></li>
+    <li><a href="yantras.html" onclick="closeMobileMenu()">Янтры</a></li>
+    <li><a href="paintings.html" onclick="closeMobileMenu()">Картины</a></li>
+    <li><a href="paintings.html#stories" onclick="closeMobileMenu()">Истории картин</a></li>
+    <li><a href="yantras.html#quiz" onclick="closeMobileMenu()">Персональный подбор</a></li>
+    <li><a href="shop.html" onclick="closeMobileMenu()">Магазин</a></li>
+    <li class="nav-mobile-cta"><a href="contact.html" onclick="closeMobileMenu()">Написать</a></li>
+  </ul>
+  <a href="#contact-fork" class="nav-cta">Написать</a>
+  <button class="hamburger" id="hamburgerBtn" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<section id="contact-fork" style="padding:160px 60px 120px;">
+  <div class="glow-line" style="top:0;"></div>
+  <div style="max-width:640px;margin:0 auto;text-align:center;">
+    <h1 class="section-title reveal">Свяжитесь с Anastasie</h1>
+    <p class="reveal reveal-delay-1" style="color:var(--text-dim);margin-top:14px;font-size:14px;">Все три - это я. Выбирайте, что вам ближе.</p>
+  </div>
+
+  <div style="max-width:340px;margin:56px auto 0;display:flex;flex-direction:column;gap:18px;">
+    <a href="https://t.me/anastasie_universe_bot" target="_blank" class="hero-btn reveal" style="opacity:1;animation:none;color:#fff;background:var(--gold);border-color:var(--gold);display:block;text-align:center;">Написать в Telegram</a>
+    <a href="https://vk.ru/anastasie_universe" target="_blank" class="hero-btn reveal reveal-delay-1" style="opacity:1;animation:none;color:#fff;background:var(--terracotta);border-color:var(--terracotta);display:block;text-align:center;">Написать в VK</a>
+    <a href="mailto:anastasie_universe@mail.ru" class="hero-btn reveal reveal-delay-2" style="opacity:1;animation:none;color:#fff;background:#4A3826;border-color:#4A3826;display:block;text-align:center;">Написать на почту</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      Anastasie Universe
+      <span>Энергетический художник · @anastasie_universe</span>
+    </div>
+    <div class="footer-links">
+      <a href="about.html">Обо мне</a>
+      <a href="yantras.html">Янтры</a>
+      <a href="shop.html">Магазин</a>
+      <a href="paintings.html#stories">Истории картин</a>
+    </div>
+    <div class="footer-social">
+      <span class="footer-social-label">Соцсети:</span>
+      <a href="https://t.me/lifeasanastasie" target="_blank" class="social-link" title="Telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4"/></svg></a>
+      <a href="https://www.instagram.com/anastasie_universe?igsh=dGU2MTB3bWl2OXdr&utm_source=qr" target="_blank" class="social-link" title="Instagram*" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.2"/><path d="M16.5 7.5l0 .01"/></svg></a>
+      <a href="https://youtube.com/@anastasie_universe?si=VTZ12D5fS79ERxpj" target="_blank" class="social-link" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/></svg></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">
+      <a href="legal.html#privacy">Политика конфиденциальности</a>
+      <a href="legal.html#returns">Политика возврата</a>
+      <a href="legal.html#offer">Публичная оферта</a>
+    </div>
+    <div style="margin-top:12px;">© 2026 Anastasie Universe · Все права защищены · Самозанятый Кормщикова Анастасия Андреевна · ИНН 402577263044</div>
+    <span style="font-size:10px;opacity:0.5;margin-top:6px;display:inline-block;">* Instagram принадлежит Meta - организации, признанной экстремистской и запрещённой на территории РФ</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

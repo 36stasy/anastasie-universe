@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anastasie Universe — энергетические картины и янтры</title>
+<meta name="description" content="Пространство Anastasie: энергетические картины, янтры и духовное искусство, которое меняет пространство и жизни людей.">
+<meta name="keywords" content="Anastasie Universe, энергетические картины, янтры, купить янтру, сакральная геометрия, духовный художник, картины на заказ, эзотерика, медитация">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://anastasieuniverse.online/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anastasie Universe">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Anastasie Universe — энергетические картины и янтры">
+<meta property="og:description" content="Пространство Anastasie: энергетические картины, янтры и духовное искусство, которое меняет пространство и жизни людей.">
+<meta property="og:url" content="https://anastasieuniverse.online/">
+<meta property="og:image" content="https://anastasieuniverse.online/images/lakshmi.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Anastasie Universe — энергетические картины и янтры">
+<meta name="twitter:description" content="Пространство Anastasie: энергетические картины, янтры и духовное искусство, которое меняет пространство и жизни людей.">
+<meta name="twitter:image" content="https://anastasieuniverse.online/images/lakshmi.jpg">
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Анастасия Кормщикова",
+  "alternateName": "Anastasie",
+  "url": "https://anastasieuniverse.online/",
+  "image": "https://anastasieuniverse.online/images/about-9.jpg",
+  "jobTitle": "Энергетический художник, духовный проводник",
+  "sameAs": [
+    "https://t.me/lifeasanastasie",
+    "https://www.instagram.com/anastasie_universe",
+    "https://youtube.com/@anastasie_universe",
+    "https://vk.ru/anastasie_universe"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Anastasie Universe",
+  "url": "https://anastasieuniverse.online/"
+}
+</script>
+</head>
+<body>
+
+<!-- Курсор -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Звёздный фон -->
+<canvas id="starCanvas"></canvas>
+
+<!-- Мобильный оверлей -->
+<div class="mobile-menu-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+
+<!-- NAV -->
+<nav id="navbar" class="nav-transparent" data-transparent="true">
+  <a class="nav-logo" href="index.html">Anastasie</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="index.html" class="active" onclick="closeMobileMenu()">Главная</a></li>
+    <li><a href="about.html" onclick="closeMobileMenu()">Обо мне</a></li>
+    <li><a href="yantras.html" onclick="closeMobileMenu()">Янтры</a></li>
+    <li><a href="paintings.html" onclick="closeMobileMenu()">Картины</a></li>
+    <li><a href="paintings.html#stories" onclick="closeMobileMenu()">Истории картин</a></li>
+    <li><a href="yantras.html#quiz" onclick="closeMobileMenu()">Персональный подбор</a></li>
+    <li><a href="shop.html" onclick="closeMobileMenu()">Магазин</a></li>
+    <li class="nav-mobile-cta"><a href="contact.html" onclick="closeMobileMenu()">Написать</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Написать</a>
+  <button class="hamburger" id="hamburgerBtn" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<section id="hero">
+  <!-- Sacred geometry background -->
+  <svg class="hero-sacred" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="300" cy="300" r="280" stroke="#C4472B" stroke-width="0.5"/>
+    <circle cx="300" cy="300" r="200" stroke="#C4472B" stroke-width="0.5"/>
+    <circle cx="300" cy="300" r="140" stroke="#C4472B" stroke-width="0.5"/>
+    <circle cx="300" cy="300" r="80" stroke="#C4472B" stroke-width="0.5"/>
+    <!-- Sri Yantra simplified -->
+    <polygon points="300,60 520,420 80,420" stroke="#C4472B" stroke-width="0.5" fill="none"/>
+    <polygon points="300,540 80,180 520,180" stroke="#C4472B" stroke-width="0.5" fill="none"/>
+    <polygon points="300,100 480,380 120,380" stroke="#C4472B" stroke-width="0.3" fill="none"/>
+    <polygon points="300,500 120,220 480,220" stroke="#C4472B" stroke-width="0.3" fill="none"/>
+    <polygon points="300,140 460,340 140,340" stroke="#C4472B" stroke-width="0.3" fill="none"/>
+    <polygon points="300,460 140,260 460,260" stroke="#C4472B" stroke-width="0.3" fill="none"/>
+    <!-- Lotus petals simplified -->
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(0 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(45 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(90 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(135 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(180 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(225 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(270 300 300)"/>
+    <ellipse cx="300" cy="180" rx="20" ry="40" stroke="#C4472B" stroke-width="0.3" fill="none" transform="rotate(315 300 300)"/>
+  </svg>
+
+  <!-- Hero background video -->
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="hero-video.mp4" type="video/mp4">
+    <source src="hero-video.mov" type="video/quicktime">
+  </video>
+  <div class="hero-video-overlay"></div>
+
+  <p class="hero-tagline">Энергетический художник · Духовный проводник</p>
+  <h1 class="hero-title">
+    <em>Вселенная</em>
+    Anastasie
+  </h1>
+  <p class="hero-subtitle">Янтры и картины, которые меняют пространство, судьбу и жизни</p>
+  <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:8px;">
+    <a href="yantras.html#quiz" class="hero-btn" style="opacity:1;animation:none;">Найти свою янтру</a>
+    <a href="yantras.html#what-is-yantra" class="hero-btn" style="opacity:1;animation:none;background:transparent;border-color:rgba(226,137,95,0.45);color:rgba(255,245,224,0.85);">Узнать о янтрах</a>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Прокрути вниз</span>
+  </div>
+</section>
+
+<!-- ТИЗЕР: ОБО МНЕ -->
+<section class="hub-teaser">
+  <div class="hub-teaser-inner">
+    <div class="hub-teaser-text">
+      <p class="section-label reveal">Личная история</p>
+      <h2 class="section-title reveal reveal-delay-1">Путь длиной<br>в <em>26 стран</em></h2>
+      <p class="reveal reveal-delay-2">От маленького города под Москвой - через Италию, Новую Зеландию и Крым - к дару видеть энергию и переносить её на холст. «Я пишу энергию - не просто картины, а живые инструменты, которые меняют пространство, судьбу и жизни людей».</p>
+      <a href="about.html" class="hub-teaser-link reveal reveal-delay-3">Читать историю полностью <span>→</span></a>
+    </div>
+    <div class="hub-teaser-media reveal reveal-delay-1">
+      <img src="images/about-9.jpg" alt="Anastasie" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ТИЗЕР: ЯНТРЫ -->
+<section class="hub-teaser hub-teaser-reverse">
+  <div class="hub-teaser-inner">
+    <div class="hub-teaser-text">
+      <p class="section-label reveal">Сакральная геометрия</p>
+      <h2 class="section-title reveal reveal-delay-1">Янтры, рождённые<br><em>в медитации</em></h2>
+      <p class="reveal reveal-delay-2">Каждая линия несёт вибрацию, выверенную тысячелетней традицией - технология, которой тысячи лет. Не знаете, какая энергия нужна вам сейчас? Пройдите короткий квиз и получите личную рекомендацию.</p>
+      <div class="reveal reveal-delay-3" style="display:flex;gap:24px;flex-wrap:wrap;align-items:center;">
+        <a href="yantras.html#what-is-yantra" class="hub-teaser-link">Узнать о янтрах <span>→</span></a>
+        <a href="yantras.html#quiz" class="hub-teaser-link">Пройти квиз <span>→</span></a>
+      </div>
+    </div>
+    <div class="hub-teaser-cards reveal reveal-delay-1">
+      <a href="yantras.html#yantras" class="hub-mini-card">
+        <img src="images/surya.jpg" alt="Усиленная Сурья" loading="lazy">
+        <div class="hub-mini-card-body">
+          <div class="hub-mini-name">Сурья</div>
+        </div>
+      </a>
+      <a href="yantras.html#yantras" class="hub-mini-card">
+        <img src="images/lakshmi.jpg" alt="Маха Лакшми" loading="lazy">
+        <div class="hub-mini-card-body">
+          <div class="hub-mini-name">МахаЛакшми</div>
+        </div>
+      </a>
+      <a href="yantras.html#yantras" class="hub-mini-card">
+        <img src="images/kubera.jpg" alt="Кубера" loading="lazy">
+        <div class="hub-mini-card-body">
+          <div class="hub-mini-name">Кубера</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ТИЗЕР: КАРТИНЫ -->
+<section class="hub-teaser">
+  <div class="hub-teaser-inner">
+    <div class="hub-teaser-text">
+      <p class="section-label reveal">Живая энергия на холсте</p>
+      <h2 class="section-title reveal reveal-delay-1">Картины, которые<br><em>меняют пространство</em></h2>
+      <p class="reveal reveal-delay-2">Каждая написана в состоянии потока и несёт свою задачу - любовь, изобилие, защиту, покой. Единственные экземпляры: то, что откликнулось однажды, уже не повторится.</p>
+      <a href="paintings.html" class="hub-teaser-link reveal reveal-delay-3">Смотреть картины <span>→</span></a>
+    </div>
+    <div class="hub-teaser-cards two reveal reveal-delay-1">
+      <a href="paintings.html" class="hub-mini-card">
+        <img src="images/put.jpg" alt="Путь к себе" loading="lazy">
+        <div class="hub-mini-card-body">
+          <div class="hub-mini-name">«Путь к себе»</div>
+          <div class="hub-mini-price">63 000 ₽</div>
+        </div>
+      </a>
+      <a href="paintings.html" class="hub-mini-card">
+        <img src="images/slianie.jpg" alt="Слияние миров" loading="lazy">
+        <div class="hub-mini-card-body">
+          <div class="hub-mini-name">«Слияние миров»</div>
+          <div class="hub-mini-price">57 000 ₽</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ТИЗЕР: ИСТОРИИ КАРТИН -->
+<section class="hub-teaser hub-teaser-reverse">
+  <div class="hub-teaser-inner">
+    <div class="hub-teaser-text">
+      <p class="section-label reveal">Реальные истории</p>
+      <h2 class="section-title reveal reveal-delay-1">Истории <em>картин</em></h2>
+      <p class="reveal reveal-delay-2">Клиентка заказала картину «Эдем» - на следующий день после того, как повесила её дома, встретила на улице мужчину, который попросил её номер телефона. Через два года она вышла замуж, а потом родила дочь - естественным образом, хотя врачи говорили, что это невозможно.</p>
+      <a href="paintings.html#stories" class="hub-teaser-link reveal reveal-delay-3">Все истории <span>→</span></a>
+    </div>
+    <div class="hub-case-quote reveal reveal-delay-1">
+      <div class="case-tag">История настоящего чуда любви</div>
+      <p style="font-family:'Anticva',serif;font-size:22px;font-weight:300;line-height:1.4;margin-bottom:16px;">«Уже на следующий день...»</p>
+      <p style="font-size:14px;line-height:1.9;">Через два года - свадьба. Ещё позже - дочь, хотя врачи говорили, что это невозможно.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ТИЗЕР: МАГАЗИН -->
+<section class="hub-teaser">
+  <div class="hub-teaser-inner">
+    <div class="hub-teaser-text">
+      <p class="section-label reveal">Магазин</p>
+      <h2 class="section-title reveal reveal-delay-1">Выберите свой<br><em>формат</em></h2>
+      <p class="reveal reveal-delay-2">От цифровой версии, которая приходит в Telegram за минуты, до оригинала, написанного лично для вас. Каждый формат - с гайдом по активации.</p>
+      <a href="shop.html" class="hub-teaser-link reveal reveal-delay-3">Все форматы и цены <span>→</span></a>
+    </div>
+    <div class="hub-shop-strip reveal reveal-delay-1">
+      <div class="hub-shop-mini">
+        <div class="hub-shop-mini-name">Цифровая</div>
+        <div class="hub-shop-mini-price">от 2 900 ₽</div>
+      </div>
+      <div class="hub-shop-mini">
+        <div class="hub-shop-mini-name">Печать</div>
+        <div class="hub-shop-mini-price">от 7 900 ₽</div>
+      </div>
+      <div class="hub-shop-mini">
+        <div class="hub-shop-mini-name">Янтра оригинал</div>
+        <div class="hub-shop-mini-price">от 40 000 ₽</div>
+      </div>
+      <div class="hub-shop-mini">
+        <div class="hub-shop-mini-name">Авторская</div>
+        <div class="hub-shop-mini-price">от 50 000 ₽</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ФИНАЛЬНЫЙ CTA -->
+<section class="hub-final-cta">
+  <div class="hub-final-cta-inner">
+    <p class="section-label reveal" style="color:#E2895F;justify-content:center;display:flex;">Не знаете, с чего начать?</p>
+    <h2 class="section-title reveal reveal-delay-1">Пройдите квиз -<br><em>получите свой ответ</em></h2>
+    <p class="reveal reveal-delay-2">4 вопроса. 90 секунд. Персональная рекомендация янтры и картины, которые резонируют именно с вашим запросом сейчас.</p>
+    <div class="reveal reveal-delay-3" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
+      <a href="yantras.html#quiz" class="hero-btn" style="opacity:1;animation:none;color:#fff;border-color:#E2895F;background:var(--gold);">Пройти квиз</a>
+      <a href="contact.html" class="hero-btn" style="opacity:1;animation:none;color:#FFF5E0;border-color:rgba(226,137,95,0.5);">Написать</a>
+    </div>
+  </div>
+</section>
+
+<nav class="page-nav" aria-label="Навигация по страницам">
+  <a href="shop.html" class="page-nav-link page-nav-prev">
+    <span class="page-nav-label">← Предыдущая</span>
+    <span class="page-nav-title">Магазин</span>
+  </a>
+  <a href="about.html" class="page-nav-link page-nav-next">
+    <span class="page-nav-label">Следующая →</span>
+    <span class="page-nav-title">Обо мне</span>
+  </a>
+</nav>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      Anastasie Universe
+      <span>Энергетический художник · @anastasie_universe</span>
+    </div>
+    <div class="footer-links">
+      <a href="about.html">Обо мне</a>
+      <a href="yantras.html">Янтры</a>
+      <a href="shop.html">Магазин</a>
+      <a href="paintings.html#stories">Истории картин</a>
+    </div>
+    <div class="footer-social">
+      <span class="footer-social-label">Соцсети:</span>
+      <a href="https://t.me/lifeasanastasie" target="_blank" class="social-link" title="Telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4"/></svg></a>
+      <a href="https://www.instagram.com/anastasie_universe?igsh=dGU2MTB3bWl2OXdr&utm_source=qr" target="_blank" class="social-link" title="Instagram*" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.2"/><path d="M16.5 7.5l0 .01"/></svg></a>
+      <a href="https://youtube.com/@anastasie_universe?si=VTZ12D5fS79ERxpj" target="_blank" class="social-link" title="YouTube" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z"/><path d="M10 9l5 3l-5 3z"/></svg></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">
+      <a href="legal.html#privacy">Политика конфиденциальности</a>
+      <a href="legal.html#returns">Политика возврата</a>
+      <a href="legal.html#offer">Публичная оферта</a>
+    </div>
+    <div style="margin-top:12px;">© 2026 Anastasie Universe · Все права защищены · Самозанятый Кормщикова Анастасия Андреевна · ИНН 402577263044</div>
+    <span style="font-size:10px;opacity:0.5;margin-top:6px;display:inline-block;">* Instagram принадлежит Meta - организации, признанной экстремистской и запрещённой на территории РФ</span>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
