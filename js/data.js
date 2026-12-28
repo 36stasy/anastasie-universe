@@ -72,7 +72,7 @@ const yantrasData = {
     originalNote: 'Оригинал 30×30 см · под заказ',
     sizes: [
       { code: 's', label: 'S', dim: '20×20', price: '7 900 ₽', url: 'https://payform.ru/b8bVuGT/' },
-      { code: 'm', label: 'M', dim: '30×30', price: '9 900 ₽', url: 'https://payform.ru/fobVuJh/' },
+      { code: 'm', label: 'M', dim: '30×30', price: '9 900 ₽', url: 'https://anastasieuniverse.online/contact.html' },
       { code: 'l', label: 'L', dim: '40×40', price: '11 900 ₽', url: 'https://payform.ru/gjbVuJJ/' }
     ]
   }
