@@ -212,7 +212,7 @@ figure{margin:0}figure button{text-align:left;display:block;width:100%;font-weig
 .art{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 36% 25%,#fffaf1,#ead8c1);border-radius:24px;position:relative;padding:16px;overflow:hidden;height:min(34vw,550px)}
 .art img{display:block;border-radius:20px;max-width:100%;max-height:100%;width:auto;height:auto;box-shadow:0 10px 30px #52220624;transition:transform .65s}
 figure button:hover img{transform:scale(1.028)}
-.art:after{content:'↗';color:white;font:400 21px/44px Jost;text-align:center;position:absolute;bottom:16px;right:16px;border:1px solid #fff7;border-radius:50%;background:#57160563;backdrop-filter:blur(16px);width:44px}
+.art:after{content:'';color:white;font:400 21px/44px Jost;text-align:center;position:absolute;bottom:16px;right:16px;border:1px solid #fff7;border-radius:50%;background:#57160563;backdrop-filter:blur(16px);width:44px}
 #gallery figure:first-child{grid-row:span 2}
 #gallery figure:first-child .art{height:min(79vw,1190px)}
 #gallery figure:nth-child(2) .art,#gallery figure:nth-child(3) .art{height:min(29vw,455px)}
@@ -456,7 +456,7 @@ button:focus-visible,a:focus-visible{outline:2px solid currentColor;outline-offs
 .film{display:block;position:relative;overflow:hidden;box-shadow:0 15px 45px #2a1b2926;border:3px solid #fff4df}
 .film video,.portrait .film video{display:block;width:100%;height:100%;position:static;object-fit:cover;border:0;border-radius:0}
 .portrait .film{position:absolute;bottom:-6%;right:-13%;width:42%;aspect-ratio: .73;border-radius:50% 50% 22px 22px / 36% 36% 22px 22px}
-.film:after{content:'↗';font:18px/36px Jost;border:1px solid #fffc;position:absolute;bottom:9px;right:9px;width:36px;border-radius:50%;background:#231a195c;backdrop-filter:blur(8px);color:white}
+.film:after{content:'';font:18px/36px Jost;border:1px solid #fffc;position:absolute;bottom:9px;right:9px;width:36px;border-radius:50%;background:#231a195c;backdrop-filter:blur(8px);color:white}
 .film:hover:after{background:#231a1ac7}
 #life{width:min(94%,810px)}
 #life article{padding:clamp(35px,6vw,90px) 10%}
@@ -1684,7 +1684,14 @@ footer{background:#361c2b}
 
 }
 
-:root{--file0:url(assets/cloud.jpg);--file1:url(assets/fern.png);--file2:url(assets/falls.jpg);--file3:url(assets/wind.jpg);--file4:url(assets/dance.jpg);}footer .policies{display:flex;gap:4px 24px;flex-wrap:wrap;justify-content:center;width:100%;border-top:1px solid #f9dfbd33;padding-top:12px}footer .policies a{font:400 15px/1.35 Jost;opacity:.88;text-align:center}</style><style>#chooser button img,#chooser button[aria-pressed=true] img{border:0;outline:0;border-radius:0;box-shadow:1px 2px 3px #35190c5c,4px 7px 11px -2px #52280950}</style></head><body><main><section class="wind" id="home" data-scene="0" aria-label="Вселенная Anastasie">
+:root{--file0:url(assets/cloud.jpg);--file1:url(assets/fern.png);--file2:url(assets/falls.jpg);--file3:url(assets/wind.jpg);--file4:url(assets/dance.jpg);}footer .policies{display:flex;gap:4px 24px;flex-wrap:wrap;justify-content:center;width:100%;border-top:1px solid #f9dfbd33;padding-top:12px}footer .policies a{font:400 15px/1.35 Jost;opacity:.88;text-align:center}</style><style>#chooser button img,#chooser button[aria-pressed=true] img{border:0;outline:0;border-radius:0;box-shadow:1px 2px 3px #35190c5c,4px 7px 11px -2px #52280950}</style><style id="au-icons">
+.au-icon{display:inline-block;vertical-align:-.14em;pointer-events:none;flex:none}
+:is(.btn,.buy,.gbtn,.g-foot a,.give .line,.open-now,.go-again .line)>.au-icon:last-child{margin-inline-start:.32em}
+:is(#g-prev,#original-film)>.au-icon:first-child{margin-inline-end:.32em}
+.btn>span:has(>.au-icon),.nextpic i{display:inline-flex;align-items:center}
+.round>.au-icon,#back>.au-icon,.big-photo span>.au-icon{vertical-align:middle}
+.art:after,.film:after{aspect-ratio:1;background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2019%2019%205M6%205h13v13%22%2F%3E%3C%2Fsvg%3E");background-size:57% 57%;background-position:center;background-repeat:no-repeat;pointer-events:none}
+</style></head><body><main><section class="wind" id="home" data-scene="0" aria-label="Вселенная Anastasie">
 <div class="views" aria-hidden="true">
  <div class="running"><canvas id="strands"></canvas></div>
  <div class="cataract"></div><div class="peaks"></div>
@@ -1696,19 +1703,19 @@ footer{background:#361c2b}
 <div class="title">
 <div class="small kicker">Вселенная</div>
 <h1>Anastasie</h1><p>Авторские янтры и энергетические картины</p>
-<div class="actions"><a class="btn main" id="enter" href="#author">Моя история <span>↓</span></a><a class="btn invite" href="#game"><span>✦</span> Подобрать янтру бесплатно</a></div>
+<div class="actions"><a class="btn main" id="enter" href="#author">Моя история <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></span></a><a class="btn invite" href="#game"><span>✦</span> Подобрать янтру бесплатно</a></div>
 </div>
 <div class="chapters" role="group" aria-label="Сменить пейзаж на обложке">
 <button type="button" aria-pressed="true">Лес</button>
 <button type="button" aria-pressed="false">Водопад</button>
 <button type="button" aria-pressed="false">Гималаи</button>
 </div>
-<button type="button" class="nextpic"><span class="bubble"></span><span><b>Водопад</b><small>Сменить пейзаж</small></span><i>→</i></button>
+<button type="button" class="nextpic"><span class="bubble"></span><span><b>Водопад</b><small>Сменить пейзаж</small></span><i><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></i></button>
 <div class="washout"></div>
 </section>
 <div class="jump" hidden>
 <button type="button" id="quick" aria-controls="contents" aria-expanded="false">Разделы <span>☰</span></button>
-<div id="contents" hidden><a href="#home">Главная ↑</a><a href="#author">Личная история</a><a href="#yantras">Что такое янтра</a><a href="#game">День у озера · Подбор янтры</a><a href="#yantra-room">Янтры и цены</a><a href="#atelier">Для коллекции</a><a href="#collection">Комплект из 12 янтр</a><a href="#journey">Диптих «Путь к себе»</a><a href="#gallery">Картины в наличии</a><a href="#archive">Истории картин</a><a href="#commission">Картина на заказ</a><a href="#help">Вопросы и связь</a></div>
+<div id="contents" hidden><a href="#home">Главная <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V2m-7 7 7-7 7 7"/></svg></a><a href="#author">Личная история</a><a href="#yantras">Что такое янтра</a><a href="#game">День у озера · Подбор янтры</a><a href="#yantra-room">Янтры и цены</a><a href="#atelier">Для коллекции</a><a href="#collection">Комплект из 12 янтр</a><a href="#journey">Диптих «Путь к себе»</a><a href="#gallery">Картины в наличии</a><a href="#archive">Истории картин</a><a href="#commission">Картина на заказ</a><a href="#help">Вопросы и связь</a></div>
 </div>
 <section id="author" class="duo" aria-labelledby="my-story">
 <div class="portrait"><img src="assets/portrait.jpg" alt="Анастасия в мастерской">
@@ -1718,7 +1725,7 @@ footer{background:#361c2b}
 <p>С детства я расспрашивала родителей, как устроена Вселенная и зачем мы здесь. В 12 лет они познакомили меня с буддизмом и тибетской философией. Тогда я и начала читать мантры.</p>
 <p>К концу школы у меня уже было 2 художественных образования. В 18 лет я уехала учиться в Италию. Там я стала изучать санскрит и сакральную геометрию.</p>
 <p>В 19 лет я нарисовала свою 1-ю янтру. Знаете, почему меня к этому так тянуло? У каждой янтры есть своя мантра. Я читаю её, пока веду линию за линией. Для меня это медитация с кистью в руке.</p>
-<button class="line" id="more-life">Вся моя история <span>↗</span></button>
+<button class="line" id="more-life">Вся моя история <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button>
 </div></section>
 <section id="yantras" class="duo night" aria-labelledby="about-y">
 <div class="copy"><div class="small">Сакральная геометрия</div>
@@ -1726,7 +1733,7 @@ footer{background:#361c2b}
 <p>В моей практике янтра — это инструмент коррекции пространства и жизни человека. У каждой янтры свой геометрический рисунок, своя мантра и своя задача. Поэтому, чтобы подобрать янтру, важно понять, что именно вы хотите изменить.</p>
 <p>К примеру, вы хотите начать своё дело. Если на пути постоянно возникают препятствия, я бы предложила янтру Ганеши. А если всё уже готово и вам нужна уверенность, чтобы решиться, — янтру Сурьи.</p>
 <p>День, когда начну рисовать, я выбираю по Джйотиш. И с момента, когда кисть касается холста, до последнего мазка читаю мантру этой янтры.</p>
-<div class="jump-links"><a class="line" href="#game">Подобрать бесплатно ↓</a><a class="line" href="#yantra-room">5 янтр и цены ↓</a><a class="line" href="#collection">Комплект для дома <span>↓</span></a></div>
+<div class="jump-links"><a class="line" href="#game">Подобрать бесплатно <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a><a class="line" href="#yantra-room">5 янтр и цены <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a><a class="line" href="#collection">Комплект для дома <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></span></a></div>
 </div>
 <div class="gild"><svg aria-hidden="true" class="rose" viewBox="-260 -260 520 520" fill="none" stroke="currentColor"></svg>
 <button class="film" aria-label="Увеличить видео нанесения золотой потали"><video muted loop playsinline preload="none" poster="assets/gold.jpg" src="assets/gold.mp4"></video></button>
@@ -1737,12 +1744,12 @@ footer{background:#361c2b}
 <div class="game-wrap">
 <div class="g-top"><div class="g-label">✦ &nbsp; Подбор янтры <strong>Бесплатно</strong></div><div class="g-steps" role="group" aria-label="Ход игры"></div></div>
 <div id="act"></div>
-<div class="g-foot"><button type="button" id="g-prev">← Назад</button><span>Без регистрации</span><a href="#yantra-room">К янтрам и ценам ↓</a></div>
+<div class="g-foot"><button type="button" id="g-prev"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg> Назад</button><span>Без регистрации</span><a href="#yantra-room">К янтрам и ценам <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a></div>
 </div>
 </section>
 <section id="yantra-room" aria-labelledby="room-title">
 <div class="room-head"><div><div class="small">Авторская коллекция</div><h2 id="room-title">Мои <em>янтры</em></h2></div>
-<div class="room-nav"><a class="pick-new" href="#game">✦ &nbsp; Подобрать бесплатно</a><button type="button" id="show-prices">Цены ↓</button></div></div>
+<div class="room-nav"><a class="pick-new" href="#game">✦ &nbsp; Подобрать бесплатно</a><button type="button" id="show-prices">Цены <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></button></div></div>
 <div id="chooser" role="group" aria-label="Выберите янтру"></div>
 <div class="shop-pair">
 <div class="display">
@@ -1750,11 +1757,11 @@ footer{background:#361c2b}
 <div id="interior" data-view="print">
 <div class="board"><div class="printwork"></div></div>
 </div>
-<button class="big-photo" aria-label="Рассмотреть фотографию янтры"><img alt=""><span>↗</span></button>
+<button class="big-photo" aria-label="Рассмотреть фотографию янтры"><img alt=""><span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button>
 <div class="ebook"><div class="pdf-shell"><img alt=""><span></span></div></div>
 </div>
-<div class="viewline"><span id="display-info"></span><button class="change-view">Фото работы ↗</button></div>
-<button id="fit" class="line">Примерить на своей стене ↗</button>
+<div class="viewline"><span id="display-info"></span><button class="change-view">Фото работы <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>
+<button id="fit" class="line">Примерить на своей стене <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
 </div>
 <div class="shop-copy" tabindex="-1">
 <div class="small" id="purpose"></div><h3 id="sacred-name"></h3><div id="intro"></div>
@@ -1762,7 +1769,7 @@ footer{background:#361c2b}
 <div id="dimensions" role="group" aria-label="Размер печати"></div>
 <div id="purchase" aria-live="polite"><p id="includes"></p>
 <div id="order-bar"><a class="btn rich" id="payment" target="_blank" rel="noopener noreferrer"></a><span id="pay-note"></span></div></div>
-<div class="further"><button class="watch-studio line" id="original-film" type="button" hidden>▶ Видео работы</button><button class="line" id="about-this">История янтры</button></div>
+<div class="further"><button class="watch-studio line" id="original-film" type="button" hidden><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3 21 12 5 21Z"/></svg> Видео работы</button><button class="line" id="about-this">История янтры</button></div>
 </div>
 </div>
 </section>
@@ -1770,10 +1777,10 @@ footer{background:#361c2b}
 <h2>Для вашей<br><em>коллекции</em></h2>
 <p>Сурью я писала 5 месяцев. На МахаЛакшми у меня ушло 2 года. Посмотрите, как по-разному ложится на них свет. Золотая поталь то мерцает, то вспыхивает, и холст меняется прямо у вас на глазах.</p>
 <p>Если вас интересует оригинал, мы можем вместе обсудить, как он будет смотреться именно у вас.</p>
-<a class="line" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Обсудить оригинал со мной ↗</a></div>
+<a class="line" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Обсудить оригинал со мной <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <div class="collect-art">
-<div class="studio"><button data-master="surya"><img width="2560" height="1706" loading="lazy" alt="Сурья в интерьере бутика" src="assets/master-s.jpg"><b>Сурья ↗</b><span>80 × 80 см</span><strong>450 000 ₽</strong></button><button type="button" class="watch-studio" data-film="surya"><i>▶</i> Игра света</button></div>
-<div class="studio"><button data-master="lakshmi"><img width="1920" height="2560" loading="lazy" alt="МахаЛакшми в бутике" src="assets/master-l.jpg"><b>МахаЛакшми ↗</b><span>60 × 60 см</span><strong>333 000 ₽</strong></button><button type="button" class="watch-studio" data-film="lakshmi"><i>▶</i> Фактура холста</button></div>
+<div class="studio"><button data-master="surya"><img width="2560" height="1706" loading="lazy" alt="Сурья в интерьере бутика" src="assets/master-s.jpg"><b>Сурья <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></b><span>80 × 80 см</span><strong>450 000 ₽</strong></button><button type="button" class="watch-studio" data-film="surya"><i><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3 21 12 5 21Z"/></svg></i> Игра света</button></div>
+<div class="studio"><button data-master="lakshmi"><img width="1920" height="2560" loading="lazy" alt="МахаЛакшми в бутике" src="assets/master-l.jpg"><b>МахаЛакшми <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></b><span>60 × 60 см</span><strong>333 000 ₽</strong></button><button type="button" class="watch-studio" data-film="lakshmi"><i><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3 21 12 5 21Z"/></svg></i> Фактура холста</button></div>
 </div></div></section>
 <dialog id="biowork" aria-labelledby="detail-heading"><button type="button" class="round close" aria-label="Закрыть историю">×</button><div class="textwork"></div></dialog>
 <dialog id="fitroom" aria-labelledby="fitlabel">
@@ -1781,7 +1788,7 @@ footer{background:#361c2b}
 <div class="room-action">
 <div class="mywall"><img loading="lazy" alt="Стена для примерки" id="my-photo" src="assets/room.png"><div class="piecebox" role="button" aria-label="Переместить работу по стене. Используйте стрелки" tabindex="0"><div class="printwork"></div></div></div>
 <div class="fitctrl"><div class="small" id="fitwork"></div><h2 id="fitlabel">У вас <em>дома</em></h2><p>Снимите стену прямо перед собой. Фотография останется на вашем устройстве.</p>
-<label class="upload btn rich" for="upload">Выбрать фото стены ↗<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" id="upload"></label>
+<label class="upload btn rich" for="upload">Выбрать фото стены <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg><input type="file" accept="image/jpeg,image/png,image/webp,image/avif" id="upload"></label>
 <div id="fit-alert" role="status"></div>
 <div class="wall-scale"><label for="widthmeter">Ширина видимой части стены</label><div><input id="widthmeter" type="number" min="80" max="1500" step="1" value="180" inputmode="numeric"> см</div></div>
 <div id="fit-sizes" role="group" aria-label="Примерить размер"></div>
@@ -1795,40 +1802,40 @@ footer{background:#361c2b}
 <div class="ask-card"><img alt=""><div><h2 id="ask-title"></h2><p id="ask-info"></p></div></div>
 <label for="ask-letter">Можно изменить текст перед отправкой</label>
 <textarea id="ask-letter" rows="4" maxlength="850" spellcheck="true"></textarea>
-<div class="ask-actions"><button class="btn rich" type="button" id="ask-copy">Скопировать текст</button><a class="line" id="ask-email">Открыть в почте ↗</a></div>
+<div class="ask-actions"><button class="btn rich" type="button" id="ask-copy">Скопировать текст</button><a class="line" id="ask-email">Открыть в почте <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <p class="ask-help" role="status" aria-live="polite">Скопируйте текст и вставьте его в чат. В почте текст появится автоматически.</p>
-<div class="ask-ways"><a target="_blank" rel="noopener noreferrer" href="https://t.me/anastasie_universe_bot">Telegram ↗</a><a target="_blank" rel="noopener noreferrer" href="https://vk.ru/anastasie_universe">ВКонтакте ↗</a><a class="contacts" target="_blank" rel="noopener noreferrer" href="https://anastasieuniverse.online/contact.html">Все контакты ↗</a></div>
+<div class="ask-ways"><a target="_blank" rel="noopener noreferrer" href="https://t.me/anastasie_universe_bot">Telegram <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a target="_blank" rel="noopener noreferrer" href="https://vk.ru/anastasie_universe">ВКонтакте <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="contacts" target="_blank" rel="noopener noreferrer" href="https://anastasieuniverse.online/contact.html">Все контакты <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 </div></dialog>
 <section id="collection" class="duo" aria-labelledby="set-title">
 <div class="piece"><div class="geometry" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="deck"><img width="320" height="320" loading="lazy" src="assets/y10.jpg" alt="Янтра Лакшми"><img width="320" height="320" loading="lazy" src="assets/y1.jpg" alt="Янтра Солнца"><img width="320" height="320" loading="lazy" src="assets/y6.jpg" alt="Янтра Сатурна"></div>
-<div class="slider"><button class="round" aria-label="Предыдущая янтра">←</button><span aria-live="polite"></span><button class="round" aria-label="Следующая янтра">→</button></div>
+<div class="slider"><button class="round" aria-label="Предыдущая янтра"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg></button><span aria-live="polite"></span><button class="round" aria-label="Следующая янтра"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></button></div>
 <div class="lock"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="10" width="16" height="12" rx="4"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 4v4"/></svg>Ещё 9 янтр — только в комплекте</div></div>
 <div class="copy"><div class="small">Коллекция для дома</div><h2 id="set-title">12 янтр<br><em>для гармонизации пространства</em></h2>
 <p>Если вы хотите поработать со всем домом, я создала для него отдельную серию. Я нарисовала эти 12 янтр от руки в Италии, на берегу Тирренского моря.</p>
 <p>У каждой работы своё место. Например, на востоке — янтра Солнца, на западе — Сатурна. Все 12 работают вместе.</p>
 <p>В комплект входят 12 печатных копий моих работ и бумажная книга с картой. Она поможет вам разместить янтры у себя дома. Янтры не рекомендуется помещать в рамки.</p>
-<div class="price">11 100 ₽</div><a class="btn" href="https://payform.ru/gjdksfV/" target="_blank" rel="noopener noreferrer">Купить комплект <span>↗</span></a></div>
+<div class="price">11 100 ₽</div><a class="btn" href="https://payform.ru/gjdksfV/" target="_blank" rel="noopener noreferrer">Купить комплект <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a></div>
 </section>
 <div id="journey"><section class="hero">
 <div class="stage"><div class="bg"></div><div class="wash"></div></div>
 <div class="orbit" aria-hidden="true"><svg viewBox="-400 -400 800 800" fill="none" stroke="currentColor"></svg></div>
 <canvas id="snow" aria-hidden="true"></canvas>
 <div class="center"><div class="small">Картины &nbsp; ✦ &nbsp; Диптих</div><h2>Путь <em>к себе</em></h2>
-<button class="btn travel">Показать диптих <span>↓</span></button><a class="skip" href="#gallery">Все картины ↘</a></div>
+<button class="btn travel">Показать диптих <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></span></button><a class="skip" href="#gallery">Все картины <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5 19 19M6 19h13V6"/></svg></a></div>
 <div class="reveal"><img id="mountain" tabindex="0" role="button" aria-label="Рассмотреть диптих «Путь к себе» и прочитать его историю" src="assets/p0.jpg" alt="Путь к себе. Обе части диптиха">
 <div class="caption"><div class="small">Диптих · Масло и акрил</div><h2>Путь <em>к себе</em></h2><p>На пути к священной горе монаха встречает страж.</p>
-<div class="work-actions"><button class="btn story" data-index="0">Читать историю <span>↗</span></button><a class="buy" data-sale="0" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Купить · 63 000 ₽ ↗</a></div></div></div>
+<div class="work-actions"><button class="btn story" data-index="0">Читать историю <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button><a class="buy" data-sale="0" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Купить · 63 000 ₽ <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></div>
 <div id="telescope" aria-hidden="true"><img id="peak" src="assets/summit.jpg" alt=""></div>
 <canvas id="light" aria-hidden="true"></canvas>
 </section></div>
-<button id="back" aria-label="К пейзажу Гималаев">↑</button>
+<button id="back" aria-label="К пейзажу Гималаев"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V2m-7 7 7-7 7 7"/></svg></button>
 <section id="gallery" class="block" aria-labelledby="gallery-title">
 <div class="small">Галерея &nbsp; ✦ &nbsp; 5 оригиналов</div>
 <div class="galleryhead"><h2 id="gallery-title">Картины <em>в&nbsp;наличии</em></h2>
 <p>Иногда я вижу будущую картину во сне. Иногда образ приходит в медитации. Пока я пишу, читаю мантры и вкладываю в работу намерение. У каждой картины оно своё.</p></div>
 <div class="gallery-note">Каждую картину я пишу в 1 экземпляре. Покупку оригинала и доставку мы обсудим с вами лично.</div>
-<div class="links"><a href="#archive">Истории картин в частных коллекциях ↓</a></div><div class="grid"></div></section>
+<div class="links"><a href="#archive">Истории картин в частных коллекциях <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a></div><div class="grid"></div></section>
 <section id="archive" aria-labelledby="stories-title">
 <div class="story-stage">
 <div class="story-page"><div class="folio">
@@ -1839,7 +1846,7 @@ footer{background:#361c2b}
 </div>
 <div class="afterword"><div class="small">«Эдем»</div><h3>«Пожалуйста, дорисуй птенчика»</h3>
 <p>Моя заказчица повесила «Эдем» дома. На следующий день она пошла за клубникой. У выхода из магазина её остановил мужчина и попросил номер телефона.</p>
-<button class="line story" data-index="6">Читать историю <span>↗</span></button>
+<button class="line story" data-index="6">Читать историю <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button>
 </div>
 </div></div>
 </div>
@@ -1850,11 +1857,11 @@ footer{background:#361c2b}
 <h2 id="commission-name">Картина <em>для вас</em></h2>
 <p>Бывает, вы уже знаете, с чем хотите ко мне прийти, а своей картины здесь не нашли. Расскажите, что сейчас происходит в вашей жизни и для какого места вы хотите картину.</p>
 <p>С этого разговора начинается моя работа. Я настраиваюсь на вас и ваше пространство, жду, когда придёт образ, и выбираю день, чтобы перенести его на холст. Повторов я не пишу.</p>
-<div class="orderrow"><a class="btn rich" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Обсудить заказ <span>↗</span></a><span>от 50 000 ₽</span></div></div>
+<div class="orderrow"><a class="btn rich" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Обсудить заказ <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a><span>от 50 000 ₽</span></div></div>
 <div class="atelier"><img width="1200" height="1800" loading="lazy" src="assets/angel-cloud-6.jpg" alt="Работа над картиной «Защита Архангела Михаила»"></div>
 </section>
 <section id="help">
-<div class="how-left"><div class="small">Перед покупкой</div><h2>Что важно<br><em>знать</em></h2><p>Если сомневаетесь между работами, напишите мне, где хотите разместить янтру и что сейчас меняется в вашей жизни.</p><a class="line" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Задать мне вопрос ↗</a></div>
+<div class="how-left"><div class="small">Перед покупкой</div><h2>Что важно<br><em>знать</em></h2><p>Если сомневаетесь между работами, напишите мне, где хотите разместить янтру и что сейчас меняется в вашей жизни.</p><a class="line" href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Задать мне вопрос <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
 <div class="qa">
 <details><summary>Как проходит бесплатный подбор?</summary><p>В <a href="#game">игре «День у озера»</a> вы выбираете место для нашей встречи, рассказываете о своей ситуации и уточняете, что для вас важнее. Я покажу янтру, объясню свой выбор и предложу небольшой шаг на сегодня. Почта и телефон не понадобятся.</p></details>
 <details><summary>Что входит в цифровую версию янтры?</summary><p>Это файл самой янтры в высоком разрешении. Его можно открыть на экране или распечатать для себя. К нему я приложила полный гайд по активации, мантрам и размещению янтры дома. Если вы хотите получить готовую работу на бумаге, выберите «Печать».</p></details>
@@ -1864,9 +1871,9 @@ footer{background:#361c2b}
 <details><summary>Нужна ли рамка для янтры?</summary><p>Янтру не рекомендуется помещать в рамку. По моему опыту, рамка ограничивает влияние янтры на пространство. Повесьте работу такой, какой вы её получили. Если печатаете сами, сохраните края рисунка.</p></details>
 <details><summary>Как приобрести оригинал?</summary><p>Выберите <a href="#atelier">работу для коллекции</a> или напишите мне о вашей идее. Мы лично обсудим размер, материалы, сроки и доставку. Если оригинал уже написан, я подтвержу, что он свободен.</p></details>
 </div></section>
-<footer><a href="#home">Anastasie Universe ↑</a><a href="#author">Обо мне</a><a href="#game">Бесплатный подбор</a><a href="#yantra-room">Янтры</a><a href="#collection">Комплект</a><a href="#gallery">Картины</a><a href="#archive">Истории картин</a><a href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Написать мне ↗</a><div class="policies"><a href="legal.html#privacy">Политика конфиденциальности</a><a href="legal.html#returns">Политика возврата</a><a href="legal.html#offer">Публичная оферта</a></div></footer>
+<footer><a href="#home">Anastasie Universe <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V2m-7 7 7-7 7 7"/></svg></a><a href="#author">Обо мне</a><a href="#game">Бесплатный подбор</a><a href="#yantra-room">Янтры</a><a href="#collection">Комплект</a><a href="#gallery">Картины</a><a href="#archive">Истории картин</a><a href="https://anastasieuniverse.online/contact.html" target="_blank" rel="noopener noreferrer">Написать мне <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><div class="policies"><a href="legal.html#privacy">Политика конфиденциальности</a><a href="legal.html#returns">Политика возврата</a><a href="legal.html#offer">Публичная оферта</a></div></footer>
 </main>
-<dialog id="reader" aria-labelledby="work-title"><button class="round close" aria-label="Закрыть">×</button><div class="reader"><div class="inspection"><button class="zoom" aria-label="Увеличить картину"><img alt=""></button><div class="macros" hidden></div></div><div class="reading"><div class="small"></div><h2 id="work-title"></h2><div class="prose"></div><div id="read-sale"></div><button class="line nextstory">Следующая история →</button></div></div></dialog>
+<dialog id="reader" aria-labelledby="work-title"><button class="round close" aria-label="Закрыть">×</button><div class="reader"><div class="inspection"><button class="zoom" aria-label="Увеличить картину"><img alt=""></button><div class="macros" hidden></div></div><div class="reading"><div class="small"></div><h2 id="work-title"></h2><div class="prose"></div><div id="read-sale"></div><button class="line nextstory">Следующая история <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></button></div></div></dialog>
 <canvas id="trail" aria-hidden="true"></canvas>
 <dialog id="cinema" aria-label="Работа над янтрой"><button class="round close" aria-label="Закрыть видео">×</button><div id="reel"></div></dialog>
 <dialog id="preview-work" aria-label="Янтра крупным планом"><button class="round close" aria-label="Закрыть изображение">×</button><div><img alt=""></div></dialog>
@@ -1913,7 +1920,7 @@ footer{background:#361c2b}
 <p>Бывает, я уже давно отдала картину, а её история только начинается. Как с «Эдемом». Я написала пару туканов для девушки, которая мечтала встретить свою любовь. А через несколько лет она попросила меня дорисовать им птенца.</p>
 <p>Я создала Anastasie Universe как пространство, где вы можете вспомнить, кто вы на самом деле.</p>
 <div class="sign">Ваша Anastasie</div>
-<div class="jump-links"><a class="line" href="#yantras">К янтрам ↓</a><a class="line" href="#archive">Истории картин ↓</a></div>
+<div class="jump-links"><a class="line" href="#yantras">К янтрам <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a><a class="line" href="#archive">Истории картин <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a></div>
 </div>
 </div>
 </article>
@@ -2085,10 +2092,10 @@ function setBoard(el,key,cm){
 function display(view){
  const data=offerings[selected],size=data.sizes[sizeNow]
  roomArt.hidden=view!=='print';zoomArt.hidden=view!=='photo';book.hidden=view!=='digital'
- $('.change-view').textContent=view!=='photo'?'Фото работы ↗':format==='print'?'В интерьере ↗':format==='digital'?'Вернуть PDF ↗':'Увеличить ↗'
+ $('.change-view').innerHTML=view!=='photo'?'Фото работы <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>':format==='print'?'В интерьере <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>':format==='digital'?'Вернуть PDF <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>':'Увеличить <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>'
  $('#display-info').textContent=view==='print'?'Примерка · '+size.label+' · '+formatCm(size):view==='photo'?'Фотография работы':'Янтра и гайд · Электронное издание'
  $('#fit').hidden=format!=='print'&&!(format==='original'&&fullSize[selected])
- $('#fit').textContent=format==='original'?'Примерить оригинал на стене ↗':'Примерить на своей стене ↗'
+ $('#fit').innerHTML=format==='original'?'Примерить оригинал на стене <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>':'Примерить на своей стене <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>'
  $('#original-film').hidden=!(format==='original'&&clips[selected])
  if(view==='print'){
    setBoard(roomArt,selected,parseInt(size.dim))
@@ -2123,7 +2130,8 @@ function chooseFormat(fmt,size=sizeNow){
  'Готовая ламинированная печать и полный гайд по активации и размещению. Доставка СДЭК. Янтру не рекомендуется помещать в рамку.'
  priceBtn.href=href||orderURL
  const action=original?(data.originalNote.toLowerCase().includes('заказ')?'Обсудить заказ':'Запросить оригинал'):manual?'Заказать у автора':digital?'Купить PDF':'Купить печать'
- priceBtn.textContent=action+' · '+price+' ↗'
+ priceBtn.textContent=action+' · '+price
+ priceBtn.insertAdjacentHTML('beforeend','<svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg>')
  priceBtn.setAttribute('aria-label',action+'. '+data.name+(print?' '+formatCm(data.sizes[size]):'')+' · '+price)
  $('#pay-note').textContent=original?'Лично с Анастасией':manual?'Печать M · 30 × 30 см. Напрямую у автора':print?'Печать '+data.sizes[size].label+' · Оплата через Prodamus':'Оплата через Prodamus'
  display(original?'photo':fmt)
@@ -2160,7 +2168,7 @@ function seeWork(key,fmt){
 all('[data-master]').forEach(b=>b.onclick=()=>seeWork(b.dataset.master,'original'))
 $('#about-this').onclick=()=>{
  const data=offerings[selected],note=chaptersByName[selected],m=meanings[selected]
- $('.textwork').innerHTML='<img loading="lazy" alt=""><div><div class="small">'+m[1]+'</div><h2 id="detail-heading">'+data.name+'</h2><p>'+m[2]+'</p><p>'+m[3]+'</p><button class="line" id="read-pair">История картины «'+works[note.id][0]+'» ↗</button></div>'
+ $('.textwork').innerHTML='<img loading="lazy" alt=""><div><div class="small">'+m[1]+'</div><h2 id="detail-heading">'+data.name+'</h2><p>'+m[2]+'</p><p>'+m[3]+'</p><button class="line" id="read-pair">История картины «'+works[note.id][0]+'» <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>'
  $('.textwork img').src=data.img;$('.textwork img').alt=data.name
  $('#read-pair').onclick=()=>{bioWork.close();read(note.id)}
  bioWork.showModal();bioWork.scrollTop=0
@@ -2318,11 +2326,11 @@ const wishes=[
 const eveningArt='assets/trip1.jpg',arches='assets/trip6.jpg'
 const act=$('#act'),game=$('#game'),gBack=$('#g-prev'),gSteps=$('.g-steps')
 let place=-1,way=[],phase=0,foilOff=()=>{},found=null,directChoice=null,returnStep=0
-const gamePhoto=(s,i)=>'<button class="passage" data-trip="'+i+'"><span class="arch-window"><img loading="lazy" src="'+s.img+'" alt=""><i aria-hidden="true">↗</i></span><span class="gate-caption"><strong>'+s.name+'</strong><span>'+s.sub+'</span></span></button>'
-const gameOption=(s,i)=>'<button class="envelope" data-trip="'+i+'"><span>'+s.label+'</span><i aria-hidden="true">↗</i></button>'
+const gamePhoto=(s,i)=>'<button class="passage" data-trip="'+i+'"><span class="arch-window"><img loading="lazy" src="'+s.img+'" alt=""><i aria-hidden="true"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></i></span><span class="gate-caption"><strong>'+s.name+'</strong><span>'+s.sub+'</span></span></button>'
+const gameOption=(s,i)=>'<button class="envelope" data-trip="'+i+'"><span>'+s.label+'</span><i aria-hidden="true"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></i></button>'
 function goalLink(n){
  const label=n===0?'Сразу выбрать по цели':'У меня другая ситуация'
- return '<button class="goal-link" id="choose-goal" type="button">'+label+' <span aria-hidden="true">→</span></button>'
+ return '<button class="goal-link" id="choose-goal" type="button">'+label+' <span aria-hidden="true"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></span></button>'
 }
 function renderThemes(){
  const topic=way[0]
@@ -2351,7 +2359,7 @@ function setScene(photo){
 }
 function daytime(location){
  const film=place===2&&!reduce
- const media=film?'<video muted loop playsinline preload="metadata" poster="'+location.scene+'" src="assets/lines.mp4" aria-hidden="true"></video><button class="pause-walk" type="button" aria-label="Поставить видео на паузу">Ⅱ</button>':'<img src="'+location.scene+'" alt="">'
+ const media=film?'<video muted loop playsinline preload="metadata" poster="'+location.scene+'" src="assets/lines.mp4" aria-hidden="true"></video><button class="pause-walk" type="button" aria-label="Поставить видео на паузу"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>':'<img src="'+location.scene+'" alt="">'
  const topics=themes.map((s,i)=>'<button data-topic="'+i+'" type="button" aria-controls="day-choices">'+s+'</button>').join('')
  act.innerHTML='<div class="act-copy"><div class="day-view">'+media+'</div><div class="day-place">'+location.tag+'</div><div class="linger"><p>'+location.lead+'</p><h2 tabindex="-1">'+location.title+'</h2></div></div><div class="game-choices"><div class="topic-nav" role="group" aria-label="Тема разговора">'+topics+'</div><div id="day-choices" class="moments" aria-live="polite"></div>'+goalLink(1)+'</div>'
  renderThemes()
@@ -2359,7 +2367,7 @@ function daytime(location){
   const v=$('.day-view video'),control=$('.pause-walk')
   const sync=()=>{if(document.hidden||$('dialog[open]')||!seen||paused)v.pause();else v.play().catch(()=>{})}
   let seen=false,paused=false
-  const update=()=>{control.setAttribute('aria-label',v.paused?'Воспроизвести видео':'Поставить видео на паузу');control.textContent=v.paused?'▷':'Ⅱ'}
+  const update=()=>{control.setAttribute('aria-label',v.paused?'Воспроизвести видео':'Поставить видео на паузу');control.innerHTML=v.paused?'<svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3 21 12 5 21Z"/></svg>':'<svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>'}
   v.muted=true;v.onplaying=v.onpause=update;update()
   control.onclick=()=>{paused=!v.paused;sync()}
   const observer=new IntersectionObserver(([item])=>{seen=item.isIntersecting;sync()})
@@ -2373,16 +2381,16 @@ function daytime(location){
 function recommendation(picked,other,location){
  const key=picked.key,note=chaptersByName[key],photo=location?.img||arches
  found=key;selectYantra(key,'print')
- const flip='<button class="flip-note" aria-label="Перевернуть открытку и прочитать записку на сегодня" aria-controls="letter" aria-expanded="false"><span aria-hidden="true">↻</span> Перевернуть открытку</button>'
- const card='<div class="souvenir"><div class="postcard"><button class="photo-front" aria-label="Рассмотреть янтру «'+note.name+'»"><img src="'+offerings[key].img+'" alt="'+sceneTitle(key)+'"><span aria-hidden="true">↗</span></button><div class="note-back" id="letter" inert><div class="postmark"><em>На сегодня</em><img src="'+photo+'" alt=""></div><div class="step-now">'+picked.next+'</div><div class="sign">✦ &nbsp; Anastasie</div></div></div>'+flip+'</div>'
- const more=other?'<button class="line" id="second">Другой вариант · '+other.title+' →</button>':''
- act.innerHTML=card+'<div class="act-copy result"><div class="recommendation-tag">Моя рекомендация</div><h2 tabindex="-1">'+note.name+'</h2><p class="intent">'+(picked.title||picked.label)+'</p><p>'+(picked.why||matchReason[key])+'</p><div class="give"><button id="go-shopping">Примерить и узнать цену <span>↗</span></button><button id="story-yantra" class="line">История янтры ↗</button></div><div class="go-again"><button class="line" id="again">Начать заново</button>'+more+'</div></div>'
+ const flip='<button class="flip-note" aria-label="Перевернуть открытку и прочитать записку на сегодня" aria-controls="letter" aria-expanded="false"><span aria-hidden="true"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 10a8.5 8.5 0 1 0-.7 6M21 4v6.5h-6.5"/></svg></span> Перевернуть открытку</button>'
+ const card='<div class="souvenir"><div class="postcard"><button class="photo-front" aria-label="Рассмотреть янтру «'+note.name+'»"><img src="'+offerings[key].img+'" alt="'+sceneTitle(key)+'"><span aria-hidden="true"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button><div class="note-back" id="letter" inert><div class="postmark"><em>На сегодня</em><img src="'+photo+'" alt=""></div><div class="step-now">'+picked.next+'</div><div class="sign">✦ &nbsp; Anastasie</div></div></div>'+flip+'</div>'
+ const more=other?'<button class="line" id="second">Другой вариант · '+other.title+' <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></button>':''
+ act.innerHTML=card+'<div class="act-copy result"><div class="recommendation-tag">Моя рекомендация</div><h2 tabindex="-1">'+note.name+'</h2><p class="intent">'+(picked.title||picked.label)+'</p><p>'+(picked.why||matchReason[key])+'</p><div class="give"><button id="go-shopping">Примерить и узнать цену <span><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button><button id="story-yantra" class="line">История янтры <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div><div class="go-again"><button class="line" id="again">Начать заново</button>'+more+'</div></div>'
  const turn=$('.flip-note'),front=$('.photo-front'),backside=$('#letter')
  front.onclick=()=>zoomPhoto(key)
  turn.onclick=()=>{
   const flipped=$('.postcard').classList.toggle('flipped')
   front.inert=flipped;backside.inert=!flipped;turn.setAttribute('aria-expanded',String(flipped))
-  turn.innerHTML='<span aria-hidden="true">↻</span> '+(flipped?'Вернуться к янтре':'Перевернуть открытку')
+  turn.innerHTML='<span aria-hidden="true"><svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 10a8.5 8.5 0 1 0-.7 6M21 4v6.5h-6.5"/></svg></span> '+(flipped?'Вернуться к янтре':'Перевернуть открытку')
   // Rotate only during the turn. Flat resting layers keep the painting and the small lettering sharp.
   if(!reduce){
    const departing=flipped?front:backside,arriving=flipped?backside:front
@@ -2405,7 +2413,7 @@ function journeyStep(n,focus=true){
  const direct=directChoice!==null
  const picked=direct?purposes[directChoice]:c?.options[way[2]]
  showProgress(n,direct)
- gBack.hidden=!n;gBack.textContent=n===4?'← Изменить ответ':'← Назад'
+ gBack.hidden=!n;gBack.innerHTML=n===4?'<svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg> Изменить ответ':'<svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2m7-7-7 7 7 7"/></svg> Назад'
  $('.g-foot span').textContent=['3 выбора · Без регистрации','Можно сменить тему','Выберите, что ближе','Без регистрации','Бесплатный подбор','Без регистрации'][n]
  setScene(n===0||n===5?arches:n===1?location.img:eveningArt)
  if(n===0){
@@ -2417,10 +2425,10 @@ function journeyStep(n,focus=true){
   act.innerHTML='<div class="act-copy"><div class="evening">На закате · '+location.tag+'</div><p class="context">'+c.label+'</p><h2 tabindex="-1">'+c.question+'</h2></div><div class="game-choices"><div class="twins">'+choices.join('')+'</div>'+goalLink(2)+'</div>'
  }
  if(n===5){
-  act.innerHTML='<div class="act-copy"><div class="small">Выбор по цели</div><h2 tabindex="-1">Чего вам <em>хочется?</em></h2><p>Выберите то, что вам ближе. Я расскажу, с какой янтрой связываю это намерение.</p><a class="line all-works" href="#yantra-room">Смотреть все 5 янтр ↓</a></div><div class="moments">'+purposes.map(gameOption).join('')+'</div>'
+  act.innerHTML='<div class="act-copy"><div class="small">Выбор по цели</div><h2 tabindex="-1">Чего вам <em>хочется?</em></h2><p>Выберите то, что вам ближе. Я расскажу, с какой янтрой связываю это намерение.</p><a class="line all-works" href="#yantra-room">Смотреть все 5 янтр <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20m-7-7 7 7 7-7"/></svg></a></div><div class="moments">'+purposes.map(gameOption).join('')+'</div>'
  }
  if(n===3){
-  act.innerHTML='<div class="act-copy"><div class="evening">'+(direct?'Ваш выбор':'Вечер в мастерской')+'</div><h2 tabindex="-1">Под слоем <em>золота</em></h2><p class="task">Проведите по золоту пальцем или мышью, чтобы увидеть выбранную для вас янтру.</p><button class="open-now line">Открыть сразу →</button></div><div class="leafwrap"><div class="leaf"><img src="'+offerings[picked.key].img+'" alt=""><canvas aria-hidden="true"></canvas></div></div>'
+  act.innerHTML='<div class="act-copy"><div class="evening">'+(direct?'Ваш выбор':'Вечер в мастерской')+'</div><h2 tabindex="-1">Под слоем <em>золота</em></h2><p class="task">Проведите по золоту пальцем или мышью, чтобы увидеть выбранную для вас янтру.</p><button class="open-now line">Открыть сразу <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg></button></div><div class="leafwrap"><div class="leaf"><img src="'+offerings[picked.key].img+'" alt=""><canvas aria-hidden="true"></canvas></div></div>'
   $('.open-now').onclick=()=>journeyStep(4)
   if(!reduce)peelGold()
   else { $('.leaf canvas').hidden=true;$('.act-copy .task').textContent='Ваша янтра готова. Откройте рекомендацию.' }
@@ -2553,13 +2561,13 @@ const details={
 }
 const materials=['Диптих · Холст, акрил и масло','Холст, акрил','Холст, акрил','Холст, акрил','Холст, акрил','Холст, акрил и золотая поталь','Холст, акрил','Холст, акрил','Холст, акрил и драгоценные камни','Холст, акрил','Холст, акрил','Холст, акрил','Холст, акрил','Холст, акрил','Холст, масло','Холст, акрил']
 function saleLink(i,price,compact=false){
- return '<a class="buy'+(compact?'':' btn rich')+'" href="'+orderURL+'" data-sale="'+i+'" aria-label="Купить «'+works[i][0]+'» за '+price+' ₽. Согласовать покупку с автором" title="Договориться о покупке с Анастасией" target="_blank" rel="noopener noreferrer">Купить'+(compact?'':' · '+price+' ₽')+' ↗</a>'
+ return '<a class="buy'+(compact?'':' btn rich')+'" href="'+orderURL+'" data-sale="'+i+'" aria-label="Купить «'+works[i][0]+'» за '+price+' ₽. Согласовать покупку с автором" title="Договориться о покупке с Анастасией" target="_blank" rel="noopener noreferrer">Купить'+(compact?'':' · '+price+' ₽')+' <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>'
 }
 order.forEach(i=>{
  const [title,price,hook]=works[i]
  const f=document.createElement('figure')
  let pic='<button class="story art" data-index="'+i+'" aria-label="Читать историю картины «'+title+'»"><img alt="'+title+'" decoding="async"></button>'
- f.innerHTML=pic+(i===6?'':'<figcaption><h3>'+title+'</h3><p>'+hook+'</p><div class="row"><button class="line story" data-index="'+i+'">Читать историю ↗</button>'+(price?'<div class="offer-line"><span>'+price+' ₽</span>'+saleLink(i,price,true)+'</div>':'')+'</div></figcaption>')
+ f.innerHTML=pic+(i===6?'':'<figcaption><h3>'+title+'</h3><p>'+hook+'</p><div class="row"><button class="line story" data-index="'+i+'">Читать историю <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button>'+(price?'<div class="offer-line"><span>'+price+' ₽</span>'+saleLink(i,price,true)+'</div>':'')+'</div></figcaption>')
  let a=f.querySelector('img');a.loading='lazy';a.width=actualSizes[i][0];a.height=actualSizes[i][1];a.style.aspectRatio='auto '+a.width+'/'+a.height
  a.onload=()=>a.classList.toggle('land',a.naturalWidth>a.naturalHeight)
  a.src=paths[i]
@@ -2588,7 +2596,7 @@ function read(i){
  $('.prose').innerHTML='<div class="medium">'+materials[i]+'</div>'+[hook,...text].map(p=>'<p>'+p+'</p>').join('')
  $('#read-sale').innerHTML=price?saleLink(i,price)+'<small>Покупку и доставку оригинала мы обсудим лично.</small>':''
  const next=order[(order.indexOf(i)+1)%order.length]
- $('.nextstory').innerHTML='Дальше · «'+works[next][0]+'» →'
+ $('.nextstory').innerHTML='Дальше · «'+works[next][0]+'» <svg class="au-icon" aria-hidden="true" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20m-7-7 7 7-7 7"/></svg>'
  if(!modal.open)modal.showModal()
  else if(!reduce)$('.reading').animate([{opacity:.12,translate:'12px 0'},{opacity:1,translate:'0 0'}],{duration:350,easing:'ease-out'})
  modal.scrollTop=0;$('#reader .close').focus({preventScroll:true})
